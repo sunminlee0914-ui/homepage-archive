@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
   <style>
     /* ── 퓨어 파운드케이크 상세: 레시피 영역 (이 페이지 전용) ── */
+    #recipe, #ingredients, #tools { scroll-margin-top: 90px; }
     /* 제목 */
     .pd-product-name.pc-title { font-family: 'Gowun Batang', 'KoPubWorldBatang', serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 24px; }
     .pc-title .pc-title-sub { display: block; margin-top: 6px; font-family: 'Nanum Pen Script', cursive; font-style: normal; font-weight: 400; font-size: clamp(32px, 3.4vw, 42px); letter-spacing: 0; color: var(--mustard-dk); }
@@ -231,11 +232,13 @@
       </div>
 
       <div class="pd-links">
-        <a href="#recipe">레시피 바로 보기</a>
+        <a href="#recipe">레시피 보기</a>
         <span>·</span>
         <a href="https://www.youtube.com/@다이어트영수증" target="_blank" rel="noopener noreferrer">유튜브 영상 보기</a>
         <span>·</span>
-        <a href="http://bit.ly/4eb3c7J" target="_blank" rel="noopener noreferrer">다영마을 카카오 채널</a>
+        <a href="#ingredients">재료 모음 보기</a>
+        <span>·</span>
+        <a href="#tools">도구 모음 보기</a>
       </div>
 
     </div>
@@ -420,7 +423,7 @@
   </section>
 
   <!-- ── 재료 모음 ── -->
-  <section class="pd-related">
+  <section class="pd-related" id="ingredients">
     <div class="pd-related-header">
       <div>
         <h2 class="section-title">재료 <em>모음</em></h2>
@@ -513,7 +516,7 @@
   </section>
 
   <!-- ── 도구 모음 ── -->
-  <section class="pd-related" style="border-top:none;padding-top:0;">
+  <section class="pd-related" id="tools" style="border-top:none;padding-top:0;">
     <div class="pd-related-header">
       <div>
         <h2 class="section-title">도구 <em>모음</em></h2>
