@@ -62,6 +62,25 @@
     .pc-steps-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 48px; margin-bottom: 64px; }
     .pc-block { background: var(--cream); padding: 32px; }
     .pc-block:last-child { grid-column: 1 / -1; }
+    /* 상온에 꺼내 두기 */
+    .pc-room { margin-top: 22px; padding: 20px 18px 16px; background: var(--white); border: 1px dashed rgba(212,150,60,0.55); border-radius: 12px; }
+    .pc-room-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 8px; margin-bottom: 14px; }
+    .pc-room-title { font-family: 'Nanum Pen Script', cursive; font-size: 30px; line-height: 1; color: var(--mustard-dk); white-space: nowrap; }
+    .pc-room-temp { font-size: 13px; color: var(--ink-lite); white-space: nowrap; }
+    .pc-room-items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0; padding: 0; list-style: none; }
+    .pc-room-items li { text-align: center; }
+    .pc-room-items img { display: block; width: 100%; max-width: 112px; margin: 0 auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; background: var(--card-bg); box-shadow: 0 4px 14px rgba(11,73,58,0.08); }
+    .pc-room-items strong { display: block; margin-top: 10px; font-size: 15px; color: var(--forest); white-space: nowrap; }
+    .pc-room-items b { display: block; font-size: 14px; font-weight: 700; color: var(--mustard-dk); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .pc-room-items span { display: block; margin-top: 2px; font-size: 13px; line-height: 1.5; color: var(--ink-mid); word-break: keep-all; }
+    .pc-order { margin-top: 22px; padding: 20px 18px 18px; background: var(--white); border: 1px dashed rgba(212,150,60,0.55); border-radius: 12px; }
+    .pc-order ol { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; }
+    .pc-order li { font-size: 14px; font-weight: 600; color: var(--forest); background: var(--mustard-lt); padding: 7px 12px; border-radius: 999px; white-space: nowrap; }
+    .pc-order li.pc-arrow { background: none; padding: 0; color: var(--mustard-dk); font-weight: 400; }
+    .pc-order li.pc-mix { background: var(--forest); color: var(--white); }
+    .pc-order p { margin: 12px 0 0; font-size: 13px; color: var(--ink-lite); }
+    .pc-room-time { display: flex; justify-content: center; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px dotted var(--border); flex-wrap: wrap; }
+    .pc-room-time span { font-size: 14px; color: var(--forest); background: var(--mustard-lt); padding: 6px 12px; border-radius: 999px; }
     /* 추천 문구가 '...'로 잘리지 않게 (이 페이지만) */
     .pd-related .product-card p:not(.product-name) { display: block; -webkit-line-clamp: unset; overflow: visible; }
     .pc-steps { margin: 0; padding-left: 22px; }
@@ -319,6 +338,37 @@
           <li><strong>틀에 종이호일을 깔아요.</strong></li>
           <li><strong>오븐을 180도로 예열해요. 5분 이상.</strong> 문을 열 때마다 온도가 떨어지고, 오븐마다 달라서 넉넉하게 돌려 두세요.</li>
         </ol>
+
+        <div class="pc-room" aria-label="상온에 미리 꺼내 둘 재료">
+          <div class="pc-room-head">
+            <span class="pc-room-title">상온에 미리 꺼내 두기</span>
+            <span class="pc-room-temp">냉장고 → 식탁 위</span>
+          </div>
+          <ul class="pc-room-items">
+            <li>
+              <img src="images/poundcake/president-portion-butter.jpg" alt="포션 버터" loading="lazy">
+              <strong>버터</strong>
+              <b>100g</b>
+              <span>눌렀을 때<br>쑥 들어가게</span>
+            </li>
+            <li>
+              <img src="images/poundcake/philadelphia-cream-cheese.jpg" alt="크림치즈" loading="lazy">
+              <strong>크림치즈</strong>
+              <b>140g</b>
+              <span>숟가락이<br>쑥 들어가게</span>
+            </li>
+            <li>
+              <img src="images/poundcake/eggs-no1.jpg" alt="계란" loading="lazy">
+              <strong>계란</strong>
+              <b>195~200g</b>
+              <span>손에 쥐어도<br>차갑지 않게</span>
+            </li>
+          </ul>
+          <div class="pc-room-time">
+            <span>☀️ 따뜻한 날 30분</span>
+            <span>❄️ 추운 날 1시간</span>
+          </div>
+        </div>
       </div>
 
       <div class="pc-block">
@@ -333,6 +383,24 @@
           <li><strong>계란 195~200g을 넣어요.</strong> 껍질이 들어가지 않게 다른 그릇에 깨서 무게를 잰 뒤 부어요.</li>
           <li><strong>핸드믹서로 섞어요.</strong> 중간에 주걱으로 볼 벽에 붙은 걸 긁어 주세요. 짧게 끊어 섞어요. 덩어리가 보인다고 너무 오래 섞으면 반죽이 분리돼요.</li>
         </ol>
+
+        <div class="pc-order" aria-label="넣는 순서 한눈에">
+          <span class="pc-room-title">넣는 순서 한눈에</span>
+          <ol>
+            <li>버터 + 크림치즈</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>소금</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li class="pc-mix">섞기</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>몽크프룻</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li class="pc-mix">섞기</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>아몬드가루</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>베이킹파우더</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>바닐라</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>알룰로스</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li>계란</li><li class="pc-arrow" aria-hidden="true">→</li>
+            <li class="pc-mix">섞기</li>
+          </ol>
+          <p>저울은 넣을 때마다 0으로 맞춰요.</p>
+        </div>
       </div>
 
       <div class="pc-block">
