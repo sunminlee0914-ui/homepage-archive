@@ -1,5 +1,7 @@
 /* [본문] Pretendard */
 @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css');
+/* [제목] 고운바탕 · [손글씨 부제] 나눔손글씨 펜 — 기울어진 글씨는 쓰지 않아요 */
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&display=swap');
 
 /* [감성 도입문] KoPubWorld Batang */
 @font-face {
@@ -215,7 +217,7 @@ img { display: block; max-width: 100%; }
 }
 
 .hero-title {
-  font-family: 'Pretendard', sans-serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: clamp(40px, 5.2vw, 70px);
   font-weight: 700;
   line-height: 1.15;
@@ -224,9 +226,9 @@ img { display: block; max-width: 100%; }
   margin-bottom: 24px;
 }
 .hero-title em {
-  font-family: 'KoPubWorldBatang', serif;
-  font-style: italic;
-  font-weight: 300;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
+  font-style: normal;
+  font-weight: 400;
   font-size: 0.82em;
   white-space: nowrap;
   color: var(--forest-mid);
@@ -242,9 +244,9 @@ img { display: block; max-width: 100%; }
 }
 
 .hero-hand {
-  font-family: 'KoPubWorldBatang', serif;
-  font-style: italic;
-  font-size: 22px;
+  font-family: 'Nanum Pen Script', cursive;
+  font-style: normal;
+  font-size: 30px;
   line-height: 1.5;
   color: var(--forest-mid);
   margin-bottom: 40px;
@@ -538,9 +540,9 @@ img { display: block; max-width: 100%; }
   color: var(--forest);
 }
 .section-title em {
-  font-family: 'KoPubWorldBatang', serif;
-  font-style: italic;
-  font-weight: 300;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
+  font-style: normal;
+  font-weight: 700;
   color: var(--forest-mid);
 }
 
@@ -763,8 +765,8 @@ img { display: block; max-width: 100%; }
 .philosophy-item { text-align: center; padding: 20px; }
 
 .philosophy-number {
-  font-family: 'KoPubWorldBatang', serif;
-  font-size: 52px; font-weight: 300;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
+  font-size: 52px; font-weight: 400;
   color: var(--mustard);
   line-height: 1; margin-bottom: 20px;
 }
@@ -912,7 +914,7 @@ img { display: block; max-width: 100%; }
   background: var(--cream);
 }
 .catalog-title {
-  font-family: 'Pretendard', sans-serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: 44px; font-weight: 700;
   letter-spacing: -0.02em; color: var(--forest); margin-bottom: 32px;
 }
@@ -1093,19 +1095,25 @@ img { display: block; max-width: 100%; }
 }
 
 .pd-product-name {
-  font-family: 'Pretendard', sans-serif;
-  font-size: clamp(28px, 3.2vw, 42px);
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
+  font-size: clamp(30px, 3.4vw, 44px);
   font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: -0.05em;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
   color: var(--forest);
-  margin-bottom: 22px;
+  margin-bottom: 24px;
+  word-break: keep-all;
 }
 .pd-product-name em {
-  font-family: 'KoPubWorldBatang', serif;
-  font-style: italic;
-  font-weight: 300;
-  color: var(--forest-mid);
+  display: block;
+  margin-top: 6px;
+  font-family: 'Nanum Pen Script', cursive;
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(32px, 3.4vw, 44px);
+  letter-spacing: 0;
+  line-height: 1.2;
+  color: var(--mustard-dk);
 }
 
 .pd-desc {
@@ -1330,7 +1338,7 @@ img { display: block; max-width: 100%; }
   .hero-image-block { width: 45%; }
   .hero-title { font-size: clamp(34px, 4.5vw, 60px); }
   .hero-desc { font-size: 16px; max-width: 380px; }
-  .hero-hand { font-size: 19px; max-width: 380px; }
+  .hero-hand { font-size: 30px; max-width: 380px; }
   .hero-notice { font-size: 13px; max-width: 290px; }
   .hero-cta { gap: 10px; }
   .hero .btn {
@@ -1408,7 +1416,7 @@ img { display: block; max-width: 100%; }
     white-space: normal;
   }
   .hero-title br { display: block; }
-  .hero-title em { font-style: italic; font-size: 0.86em; white-space: normal; }
+  .hero-title em { font-style: normal; font-size: 0.86em; white-space: normal; }
   .hero-desc {
     display: block;
     font-size: 15px;
@@ -1417,7 +1425,7 @@ img { display: block; max-width: 100%; }
     margin: 0 auto 16px;
     word-break: keep-all;
   }
-  .hero-hand { display: block; font-size: 17px; margin-bottom: 24px; }
+  .hero-hand { display: block; font-size: 26px; margin-bottom: 24px; }
   .hero-cta { flex-direction: column; align-items: stretch; gap: 10px; }
   .hero .btn {
     display: inline-flex;
@@ -1723,7 +1731,7 @@ img { display: block; max-width: 100%; }
   margin-bottom: 18px;
 }
 .gg-title {
-  font-family: 'ChosunGulim', 'Pretendard', serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: clamp(30px, 5vw, 48px);
   line-height: 1.35;
   margin-bottom: 22px;
@@ -1858,13 +1866,13 @@ img { display: block; max-width: 100%; }
 .gg-photo figcaption {
   margin-top: 12px;
   text-align: center;
-  font-family: 'KoPubWorldBatang', serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: 14px;
   color: var(--ink-lite);
   letter-spacing: 0.02em;
 }
 .gg-story h2 {
-  font-family: 'ChosunGulim', 'Pretendard', serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: clamp(24px, 3.5vw, 32px);
   color: var(--forest);
   line-height: 1.45;
@@ -1878,7 +1886,7 @@ img { display: block; max-width: 100%; }
 }
 .gg-story p strong { color: var(--forest); font-weight: 700; }
 .gg-story .gg-pull {
-  font-family: 'KoPubWorldBatang', serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: 22px;
   line-height: 1.8;
   color: var(--forest);
@@ -1919,7 +1927,7 @@ img { display: block; max-width: 100%; }
   padding: 72px 24px 88px;
 }
 .gg-final h3 {
-  font-family: 'ChosunGulim', 'Pretendard', serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: clamp(24px, 4vw, 34px);
   color: var(--forest);
   line-height: 1.4;
