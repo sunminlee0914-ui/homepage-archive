@@ -11,6 +11,20 @@
   <style>
     /* ── 퓨어 파운드케이크 상세: 레시피 영역 (이 페이지 전용) ── */
     #recipe, #ingredients, #tools { scroll-margin-top: 90px; }
+    /* 줄맞춤: 나란한 칸은 높이를 같게, 남는 자리는 카드나 사진이 채워요 */
+    .pc-meta-steps span { display: block; }
+    .pc-steps-wrap .pc-block { display: flex; flex-direction: column; }
+    .pc-steps-wrap .pc-room, .pc-steps-wrap .pc-order { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .pc-two-even > div { display: flex; flex-direction: column; }
+    .pc-steps-wrap .pc-block > :last-child { margin-top: auto; }
+    .pc-steps-wrap .pc-block > .pc-room:last-child, .pc-steps-wrap .pc-block > .pc-order:last-child { margin-top: 22px; }
+    .pc-two:not(.pc-two-even) { align-items: stretch; }
+    .pc-receipt { display: flex; flex-direction: column; }
+    .pc-receipt .pc-checklist { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+    .pc-buy { display: flex; flex-direction: column; }
+    .pc-buy > :last-child { margin-top: auto; }
+    .pc-fill-photo { flex: 1; min-height: 120px; margin: 20px 0 0; border-radius: 12px; overflow: hidden; position: relative; }
+    .pc-fill-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
     /* 사진: 화면이 넓어도 정사각형으로, 스크롤하면 따라와요 */
     .pd-images { padding: 52px 40px; }
     .pc-gallery { position: sticky; top: 96px; width: 100%; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
@@ -21,7 +35,7 @@
     .pc-gallery .pd-thumb { width: auto; height: auto; min-width: 0; aspect-ratio: 1 / 1; padding: 0; border-radius: 8px; overflow: hidden; border-width: 2px; }
     .pc-gallery .pd-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pd-info > * { max-width: 720px; }
-    @media (max-width: 900px) { .pc-gallery { position: static; } .pd-images { padding: 24px 20px; } }
+    @media (max-width: 900px) { .pc-fill-photo { min-height: 220px; } .pc-gallery { position: static; } .pd-images { padding: 24px 20px; } }
     /* 제목 */
     .pd-product-name.pc-title { font-family: 'Gowun Batang', 'KoPubWorldBatang', serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 24px; }
     .pc-title .pc-title-sub { display: block; margin-top: 6px; font-family: 'Nanum Pen Script', cursive; font-style: normal; font-weight: 400; font-size: clamp(32px, 3.4vw, 42px); letter-spacing: 0; color: var(--mustard-dk); }
@@ -42,7 +56,7 @@
     .pc-num { font-size: 13px; font-weight: 700; color: var(--white); background: var(--forest); border-radius: 20px; padding: 4px 10px; letter-spacing: 0.04em; }
 
     .pc-two { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; margin-bottom: 64px; align-items: start; }
-    .pc-two-even { grid-template-columns: 1fr 1fr; }
+    .pc-two-even { grid-template-columns: 1fr 1fr; align-items: stretch; }
 
     /* 영수증 */
     .pc-receipt { background: var(--white); padding: 28px 28px 20px; box-shadow: 0 6px 28px rgba(11,73,58,0.08); position: relative; font-variant-numeric: tabular-nums; }
@@ -192,8 +206,8 @@
         <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-2-crumb.jpg')">
           <img src="images/poundcake/gallery-2-crumb.jpg" alt="촘촘하고 촉촉한 단면" loading="lazy">
         </div>
-        <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-3-cut.jpg')">
-          <img src="images/poundcake/gallery-3-cut.jpg" alt="자른 단면과 조각" loading="lazy">
+        <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-3-loaf.jpg')">
+          <img src="images/poundcake/gallery-3-loaf.jpg" alt="종이호일 위에 썬 파운드케이크" loading="lazy">
         </div>
         <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-4-crack.jpg')">
           <img src="images/poundcake/gallery-4-crack.jpg" alt="윗면이 자연스럽게 갈라진 파운드케이크" loading="lazy">
@@ -232,13 +246,13 @@
         <p>레시피를 알려주시면서 은혜님이 몇 번이고 하신 말이에요.</p>
         <p>당뇨 베이커리를 하면서, 혈당 걱정하는 손님들이 마음 놓고 드실 빵을 굽는 게 은혜님의 일이었어요. 그래서 밀가루와 설탕을 빼는 것에서 끝내지 않았어요. 감미료 하나, 베이킹파우더 하나까지 성분표를 뒤집어 보고 직접 구워 보면서 하나하나 골랐어요.</p>
         <p>그래서 재료값이 싸지는 않아요. 대신 그 시간과 고민이 이 한 판에 그대로 들어 있어요. 건강하게, 그리고 진짜 맛있게요.</p>
-        <p class="pc-story-note">혈당이 튀지 않도록 설계한 레시피예요. 다만 몸 반응은 사람마다 달라요. 처음엔 한 조각 드시고 혈당을 한 번 재 보시면 내 몸에 맞는지 숫자로 확인할 수 있어요.</p>
+        <p class="pc-story-note">혈당이 튀지 않도록 설계한 레시피예요. 다만 몸 반응은 사람마다 달라요.</p>
       </div>
 
       <div class="pd-meta">
         <div class="pd-meta-row">
           <span class="pd-meta-label">한눈에</span>
-          <span class="pd-meta-value">밀가루 0g · 설탕 0g · 재료 9가지 · 볼 하나로 끝 · 180도 40~50분</span>
+          <span class="pd-meta-value">밀가루 0g · 설탕 0g · 재료 9가지 · 볼 하나로 끝 · 180도&nbsp;40~50분</span>
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">분량</span>
@@ -250,7 +264,7 @@
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">만드는 법</span>
-          <span class="pd-meta-value">① 버터·크림치즈·소금을 풀어요 → ② 몽크프룻 감미료 → ③ 아몬드가루·베이킹파우더·바닐라·알룰로스 → ④ 계란 → ⑤ 틀에 담아 180도에서 40분, 꼬치로 확인</span>
+          <span class="pd-meta-value pc-meta-steps"><span>① 버터·크림치즈·소금을 풀어요</span><span>② 몽크프룻 감미료</span><span>③ 아몬드가루·베이킹파우더·바닐라·알룰로스</span><span>④ 계란</span><span>⑤ 틀에 담아 180도에서 40분, 꼬치로 확인</span></span>
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">맛</span>
@@ -258,11 +272,7 @@
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">추천 대상</span>
-          <span class="pd-meta-value">빵·케이크를 끊기 힘든&nbsp;분 · 밀가루와 설탕을 줄이는 중인&nbsp;분 · 키토·저탄수 식단 중에 디저트가 그리운&nbsp;분</span>
-        </div>
-        <div class="pd-meta-row">
-          <span class="pd-meta-label">다영이 후기</span>
-          <span class="pd-meta-value">빵을 거의 안 먹는 남편이 한입 먹더니 여러 번 베어 먹었어요. 하루 지나 냉장고에서 꺼낸 게 더 맛있어서, 결국 끝자락까지 제가 다 먹었어요.</span>
+          <span class="pd-meta-value pc-meta-steps"><span>다이어트 중에도 빵이 그리운 분</span><span>밀가루와 설탕을 줄이고 싶은 분</span></span>
         </div>
       </div>
 
@@ -336,7 +346,7 @@
           <h4>🥚 계란은 무게로</h4>
           <p>중란 이상 4개면 대개 맞아요. 개수보다 195~200g에 맞추는 게 정확해요.</p>
         </div>
-        <p class="pc-aside">재료가 싸지는 않아요. 은혜님이 직접 써 보고 고른 것들이라 그래요. 대신 한 번 사 두면 여러 판을 구워요. 감미료는 한 판에 35g씩만 들어가요.</p>
+        <p class="pc-aside">밀가루 대신 아몬드가루, 설탕 대신 몽크프룻과 알룰로스. 은혜님이 성분표까지 확인하고 직접 구워 보며 고른, 믿고 먹을 수 있는 재료들이에요.</p>
         <div class="pc-tools-mini">
           <strong>도구</strong>
           저울 · 큰 볼 · 실리콘 주걱 · 핸드믹서(없으면 손 거품기) · 틀(파운드·머핀·일회용 모두 돼요) · 종이호일 · 짤주머니(없어도 돼요) · 나무 꼬치나 이쑤시개 · 오븐
@@ -498,6 +508,9 @@
           <h4>🍰 끝자락부터 드셔 보세요</h4>
           <p>은혜님도 다영이도 제일 좋아하는 부분이에요. 가장자리라 바삭하고 단짠맛이 진해요.</p>
         </div>
+        <figure class="pc-fill-photo">
+          <img src="images/poundcake/gallery-2-crumb.jpg" alt="촘촘하고 촉촉한 파운드케이크 단면" loading="lazy">
+        </figure>
       </div>
     </div>
 
