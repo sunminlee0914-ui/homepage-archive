@@ -1,0 +1,28 @@
+/* 상세 페이지 제목 글씨체: 고운바탕 + 손글씨 부제 (기울어진 글씨 없음) */
+.pd-product-name {
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
+  font-weight: 700;
+  font-size: clamp(30px, 3.4vw, 44px);
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  margin-bottom: 24px;
+  word-break: keep-all;
+}
+.pd-product-name em {
+  display: block;
+  margin-top: 6px;
+  font-family: 'Nanum Pen Script', cursive;
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(32px, 3.4vw, 44px);
+  letter-spacing: 0;
+  line-height: 1.2;
+  color: var(--mustard-dk);
+}
+.pd-product-name em::before { content: none; }
+.section-title em {
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--forest-mid);
+}
