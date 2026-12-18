@@ -532,7 +532,7 @@ img { display: block; max-width: 100%; }
 }
 
 .section-title {
-  font-family: 'Pretendard', sans-serif;
+  font-family: 'Gowun Batang', 'KoPubWorldBatang', serif;
   font-size: clamp(26px, 3.4vw, 44px);
   font-weight: 700;
   line-height: 1.2;
