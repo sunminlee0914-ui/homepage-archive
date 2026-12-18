@@ -13,6 +13,7 @@
     #recipe, #ingredients, #tools { scroll-margin-top: 90px; }
     /* 줄맞춤: 나란한 칸은 높이를 같게, 남는 자리는 카드나 사진이 채워요 */
     .pc-meta-steps span { display: block; }
+    @media (max-width: 400px) { .pc-meta-steps { font-size: 14.5px; letter-spacing: -0.01em; } }
     .pc-steps-wrap .pc-block { display: flex; flex-direction: column; }
     .pc-steps-wrap .pc-room, .pc-steps-wrap .pc-order { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
     .pc-two-even > div { display: flex; flex-direction: column; }
@@ -46,9 +47,12 @@
     .pc-story p { margin: 0 0 10px; font-size: 16px; line-height: 1.8; color: var(--ink); }
     .pc-story p:last-child { margin-bottom: 0; }
     .pc-story .pc-story-note { font-size: 14px; color: var(--ink-mid); }
-    .pc-quote { margin: -8px 0 28px; padding: 16px 20px; background: var(--mustard-lt); border-left: 3px solid var(--mustard-dk); font-size: 16px; line-height: 1.7; color: var(--forest); word-break: keep-all; }
-    .pc-quote cite { display: block; margin-top: 6px; font-size: 14px; font-style: normal; color: var(--mustard-dk); font-weight: 600; }
+    .pc-quote { position: relative; margin: 18px 0 34px; padding: 30px 24px 20px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); text-align: center; color: var(--forest); word-break: keep-all; }
+    .pc-quote::before { content: "\201C"; position: absolute; top: -24px; left: 50%; transform: translateX(-50%); padding: 0 12px; background: var(--cream); font-family: 'Gowun Batang', serif; font-size: 56px; line-height: 1; color: var(--mustard); }
+    .pc-quote p { margin: 0; font-family: 'Gowun Batang', serif; font-size: 20px; line-height: 1.75; font-weight: 400; }
+    .pc-quote cite { display: block; margin-top: 12px; font-size: 13px; font-style: normal; letter-spacing: 0.08em; color: var(--mustard-dk); font-weight: 600; }
     .pc-quote cite::before { content: "— "; }
+    @media (max-width: 640px) { .pc-quote p { font-size: 18px; } }
 
     .pc-recipe { padding: 80px 48px; background: var(--cream-alt); border-top: 1px solid var(--border); scroll-margin-top: 80px; }
     .pc-head { margin-bottom: 40px; }
@@ -232,12 +236,12 @@
 
       <p class="pd-desc" style="font-size:16px;">
         밀가루와 설탕 없이 굽는 촉촉한 파운드케이크예요.<br>
-        당뇨 베이커리를 운영하셨던 은혜님이 맨 처음 만든 레시피를, 영상 순서 그대로 옮겼어요.
+        당뇨 베이커리를 운영하셨던 은혜님이 맨 처음 만든 레시피를, 영상 순서 그대로 옮겼어요.<br>
         "퓨어 파운드"라는 이름도 은혜님이 직접 지어주셨어요.
       </p>
 
       <blockquote class="pc-quote">
-        “이게 진짜 제 첫 레시피예요. 가장 많이 구워 봤고, 저한테는 첫사랑.”
+        <p>이게 진짜 제 첫 레시피예요.<br>가장 많이 구워 봤고, 저한테는 첫사랑.</p>
         <cite>은혜님</cite>
       </blockquote>
 
@@ -245,7 +249,7 @@
         <h3>“재료가 전부예요”</h3>
         <p>레시피를 알려주시면서 은혜님이 몇 번이고 하신 말이에요.</p>
         <p>당뇨 베이커리를 하면서, 혈당 걱정하는 손님들이 마음 놓고 드실 빵을 굽는 게 은혜님의 일이었어요. 그래서 밀가루와 설탕을 빼는 것에서 끝내지 않았어요. 감미료 하나, 베이킹파우더 하나까지 성분표를 뒤집어 보고 직접 구워 보면서 하나하나 골랐어요.</p>
-        <p>그래서 재료값이 싸지는 않아요. 대신 그 시간과 고민이 이 한 판에 그대로 들어 있어요. 건강하게, 그리고 진짜 맛있게요.</p>
+        <p>그래서 재료값이 싸지는 않아요. 대신 그 시간과 고민이 이 한 판에 그대로 들어 있어요. 건강하게, 그리고 진짜 맛있게요.&nbsp;🥹</p>
         <p class="pc-story-note">혈당이 튀지 않도록 설계한 레시피예요. 다만 몸 반응은 사람마다 달라요.</p>
       </div>
 
@@ -264,15 +268,15 @@
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">만드는 법</span>
-          <span class="pd-meta-value pc-meta-steps"><span>① 버터·크림치즈·소금을 풀어요</span><span>② 몽크프룻 감미료</span><span>③ 아몬드가루·베이킹파우더·바닐라·알룰로스</span><span>④ 계란</span><span>⑤ 틀에 담아 180도에서 40분, 꼬치로 확인</span></span>
+          <span class="pd-meta-value pc-meta-steps"><span>① 버터·크림치즈·소금을 부드럽게 풀어요</span><span>② 몽크프룻 감미료를 넣고 한 번 더 섞어요</span><span>③ 아몬드가루·베이킹파우더·바닐라·알룰로스 순</span><span>④ 계란을 넣고 짧게 끊어 섞어요</span><span>⑤ 틀에 담아 180도 40분, 꼬치로 확인해요</span></span>
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">맛</span>
-          <span class="pd-meta-value">속은 쫀득하고 보들보들, 갈라진 윗면은 바삭하고 단짠 · 냉장고에 넣어 둬도 촉촉해요</span>
+          <span class="pd-meta-value">속은 쫀득 촉촉하고, 갈라진 윗면은 바삭하고 단짠!</span>
         </div>
         <div class="pd-meta-row">
           <span class="pd-meta-label">추천 대상</span>
-          <span class="pd-meta-value pc-meta-steps"><span>다이어트 중에도 빵이 그리운 분</span><span>밀가루와 설탕을 줄이고 싶은 분</span></span>
+          <span class="pd-meta-value pc-meta-steps"><span>다이어트 중에도 빵이 그리운 분</span></span>
         </div>
       </div>
 
@@ -336,7 +340,7 @@
         <div class="pc-buy-item">
           <h4>🍯 감미료는 몽크프룻, 둘 중 하나</h4>
           <p><strong>라칸토</strong>는 은혜님이 평소 쓰시는 제품이에요. 알갱이가 굵어서 믹서기에 한 번 곱게 갈아 써야 씹히지 않아요.</p>
-          <p><strong>키토라</strong>는 영상에서 쓴 제품이에요. 입자가 고와 그대로 써도 되고, 냉장 보관 뒤에도 알갱이가 씹히지 않았어요. 다만 이눌린이 28% 들어 있어서(나한과 10%, 이눌린 28%, 에리스리톨 62%) 속이 예민한 분은 불편할 수 있어요. 처음엔 한 조각만 드셔 보세요.</p>
+          <p><strong>키토라</strong>는 영상에서 쓴 제품이에요. 입자가 고와 그대로 써도 되고, 냉장 보관 뒤에도 알갱이가 씹히지 않았어요. 다만 이눌린이 28% 들어 있어서(나한과 10%, 이눌린 28%, 에리스리톨 62%) 속이 예민한 분은 불편할 수 있어요.</p>
         </div>
         <div class="pc-buy-item">
           <h4>🫧 베이킹파우더는 알루미늄 무첨가</h4>
@@ -448,7 +452,7 @@
         <p class="pc-lead">영상에서는 47분, 은혜님 댁 오븐에서는 50분쯤 걸렸어요. 굽는 동안에는 문을 열지 않아요.</p>
         <div class="pc-check">
           <div><h4>덜 익음</h4><p>꼬치에 반죽이 묻어 나와요. 틀을 흔들면 가운데가 흔들려요.</p></div>
-          <div class="pc-check-ok"><h4>완성</h4><p>꼬치에 빵가루 같은 것만 묻어 나와요.</p></div>
+          <div class="pc-check-ok"><h4>완성</h4><p>꼬치에 <strong>빵가루</strong> 같은 것만 묻어 나와요.</p></div>
         </div>
         <p class="pc-lead" style="margin-top:14px;margin-bottom:0;">꼬치는 나무 꼬치나 이쑤시개로 해요. 나무젓가락은 급할 때만요.</p>
       </div>
@@ -456,7 +460,6 @@
       <div class="pc-block">
         <h3 class="pc-h3"><span class="pc-num">05</span>식히기와 보관</h3>
         <ul class="pc-bullets">
-          <li>종이호일째 틀에서 꺼내 바람이 통하는 곳에서 식혀요.</li>
           <li>만졌을 때 뜨겁지 않으면 잘라요.</li>
           <li>냉장 보관해요. 하루 지나면 더 맛있어요. 차갑게 꺼내 먹어도 쫀득하고 보들보들해요.</li>
           <li>한 조각씩 종이호일이나 랩으로 싸 두면 맛이 거의 변하지 않아요.</li>
