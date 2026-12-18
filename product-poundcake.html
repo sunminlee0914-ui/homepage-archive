@@ -5,8 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>다이어트 영수증 by 살림이 — 퓨어 파운드케이크 레시피</title>
   <link rel="stylesheet" href="style-v3.css?v=20260917" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Nanum+Pen+Script&display=swap" rel="stylesheet" />
   <style>
     /* ── 퓨어 파운드케이크 상세: 레시피 영역 (이 페이지 전용) ── */
+    /* 제목 */
+    .pd-product-name.pc-title { font-family: 'Gowun Batang', 'KoPubWorldBatang', serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 24px; }
+    .pc-title .pc-title-sub { display: block; margin-top: 6px; font-family: 'Nanum Pen Script', cursive; font-style: normal; font-weight: 400; font-size: clamp(32px, 3.4vw, 42px); letter-spacing: 0; color: var(--mustard-dk); }
+
+    /* 재료가 전부예요 */
+    .pc-story { margin: 0 0 32px; padding: 24px 24px 20px; background: var(--card-bg); border-top: 2px solid var(--forest); word-break: keep-all; }
+    .pc-story h3 { margin: 0 0 12px; font-family: 'Gowun Batang', 'KoPubWorldBatang', serif; font-size: 22px; font-weight: 700; color: var(--forest); letter-spacing: -0.02em; }
+    .pc-story p { margin: 0 0 10px; font-size: 16px; line-height: 1.8; color: var(--ink); }
+    .pc-story p:last-child { margin-bottom: 0; }
+    .pc-story .pc-story-note { font-size: 14px; color: var(--ink-mid); }
     .pc-quote { margin: -8px 0 28px; padding: 16px 20px; background: var(--mustard-lt); border-left: 3px solid var(--mustard-dk); font-size: 16px; line-height: 1.7; color: var(--forest); word-break: keep-all; }
     .pc-quote cite { display: block; margin-top: 6px; font-size: 14px; font-style: normal; color: var(--mustard-dk); font-weight: 600; }
     .pc-quote cite::before { content: "— "; }
@@ -74,9 +87,6 @@
     .pc-flow-n { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: var(--mustard); color: var(--forest); font-size: 14px; font-weight: 700; margin-bottom: 8px; }
     .pc-flow strong { display: block; font-size: 17px; color: var(--forest); margin-bottom: 4px; }
     .pc-flow small { display: block; font-size: 14px; color: var(--ink-mid); line-height: 1.55; }
-    .pc-sub { margin: 8px 0 0; padding-left: 18px; list-style: disc; }
-    .pc-sub li { margin-bottom: 4px !important; }
-    .pc-sub li::marker { color: var(--mustard-dk); }
     .pc-buy-item p + p { margin-top: 8px; }
     .pc-buy-item strong { color: var(--forest); }
     .pc-faq-last { border-bottom: none; }
@@ -166,11 +176,11 @@
 
       <p class="pd-regimen-step">다이어트 영수증 by 살림이 × 은혜님</p>
 
-      <h1 class="pd-product-name">🍰 퓨어 파운드케이크<br><em>은혜님의 첫 레시피</em></h1>
+      <h1 class="pd-product-name pc-title">🍰 퓨어 파운드케이크<span class="pc-title-sub">은혜님의 첫 레시피</span></h1>
 
       <p class="pd-desc" style="font-size:16px;">
         밀가루와 설탕 없이 굽는 촉촉한 파운드케이크예요.<br>
-        키토 베이커리를 운영하셨던 은혜님이 맨 처음 만든 레시피를, 영상 순서 그대로 옮겼어요.
+        당뇨 베이커리를 운영하셨던 은혜님이 맨 처음 만든 레시피를, 영상 순서 그대로 옮겼어요.
         "퓨어 파운드"라는 이름도 은혜님이 직접 지어주셨어요.
       </p>
 
@@ -178,6 +188,14 @@
         “이게 진짜 제 첫 레시피예요. 가장 많이 구워 봤고, 저한테는 첫사랑.”
         <cite>은혜님</cite>
       </blockquote>
+
+      <div class="pc-story">
+        <h3>“재료가 전부예요”</h3>
+        <p>레시피를 알려주시면서 은혜님이 몇 번이고 하신 말이에요.</p>
+        <p>당뇨 베이커리를 하면서, 혈당 걱정하는 손님들이 마음 놓고 드실 빵을 굽는 게 은혜님의 일이었어요. 그래서 밀가루와 설탕을 빼는 것에서 끝내지 않았어요. 감미료 하나, 베이킹파우더 하나까지 성분표를 뒤집어 보고 직접 구워 보면서 하나하나 골랐어요.</p>
+        <p>그래서 재료값이 싸지는 않아요. 대신 그 시간과 고민이 이 한 판에 그대로 들어 있어요. 건강하게, 그리고 진짜 맛있게요.</p>
+        <p class="pc-story-note">혈당이 튀지 않도록 설계한 레시피예요. 다만 몸 반응은 사람마다 달라요. 처음엔 한 조각 드시고 혈당을 한 번 재 보시면 내 몸에 맞는지 숫자로 확인할 수 있어요.</p>
+      </div>
 
       <div class="pd-meta">
         <div class="pd-meta-row">
@@ -278,7 +296,7 @@
           <h4>🥚 계란은 무게로</h4>
           <p>중란 이상 4개면 대개 맞아요. 개수보다 195~200g에 맞추는 게 정확해요.</p>
         </div>
-        <p class="pc-aside">재료가 싸지는 않아요. 대신 한 번 사 두면 여러 판을 구워요. 감미료는 한 판에 35g씩만 들어가요.</p>
+        <p class="pc-aside">재료가 싸지는 않아요. 은혜님이 직접 써 보고 고른 것들이라 그래요. 대신 한 번 사 두면 여러 판을 구워요. 감미료는 한 판에 35g씩만 들어가요.</p>
         <div class="pc-tools-mini">
           <strong>도구</strong>
           저울 · 큰 볼 · 실리콘 주걱 · 핸드믹서(없으면 손 거품기) · 틀(파운드·머핀·일회용 모두 돼요) · 종이호일 · 짤주머니(없어도 돼요) · 나무 꼬치나 이쑤시개 · 오븐
@@ -293,15 +311,7 @@
         <h3 class="pc-h3"><span class="pc-num">01</span>섞기 전에 준비 세 가지</h3>
         <ol class="pc-steps">
           <li><strong>버터, 크림치즈, 계란을 미리 꺼내 둬요.</strong> 따뜻한 집이면 30분, 추운 날엔 1시간 전에 꺼내요. 버터를 손가락으로 눌렀을 때 쑥 들어가면 딱 좋아요. 물처럼 녹으면 안 돼요.</li>
-          <li><strong>틀에 종이호일을 깔아요.</strong>
-            <ul class="pc-sub">
-              <li>틀을 엎어 놓고 종이를 덮어 크기에 맞게 잘라요.</li>
-              <li>바닥 모양대로 손으로 눌러 자국을 내요.</li>
-              <li>자국대로 접어요. 틀보다 살짝 작게요.</li>
-              <li>네 귀퉁이의 접힌 선이 만나는 곳을 가위로 한 번씩 잘라요.</li>
-              <li>틀에 넣어요.</li>
-            </ul>
-          </li>
+          <li><strong>틀에 종이호일을 깔아요.</strong></li>
           <li><strong>오븐을 180도로 예열해요. 5분 이상.</strong> 문을 열 때마다 온도가 떨어지고, 오븐마다 달라서 넉넉하게 돌려 두세요.</li>
         </ol>
       </div>
