@@ -11,6 +11,17 @@
   <style>
     /* ── 퓨어 파운드케이크 상세: 레시피 영역 (이 페이지 전용) ── */
     #recipe, #ingredients, #tools { scroll-margin-top: 90px; }
+    /* 사진: 화면이 넓어도 정사각형으로, 스크롤하면 따라와요 */
+    .pd-images { padding: 52px 40px; }
+    .pc-gallery { position: sticky; top: 96px; width: 100%; max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+    .pc-gallery .pd-main-image { flex: none; min-height: 0; aspect-ratio: 1 / 1; border-radius: 12px; background: var(--card-bg); }
+    .pc-gallery .pd-main-image img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 12px; }
+    .pc-badge { position: absolute; left: 16px; bottom: 16px; background: rgba(11,73,58,0.88); color: #fff; font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    .pc-gallery .pd-thumbnails { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; overflow: visible; }
+    .pc-gallery .pd-thumb { width: auto; height: auto; min-width: 0; aspect-ratio: 1 / 1; padding: 0; border-radius: 8px; overflow: hidden; border-width: 2px; }
+    .pc-gallery .pd-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pd-info > * { max-width: 720px; }
+    @media (max-width: 900px) { .pc-gallery { position: static; } .pd-images { padding: 24px 20px; } }
     /* 제목 */
     .pd-product-name.pc-title { font-family: 'Gowun Batang', 'KoPubWorldBatang', serif; font-weight: 700; font-size: clamp(32px, 3.6vw, 46px); letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 24px; }
     .pc-title .pc-title-sub { display: block; margin-top: 6px; font-family: 'Nanum Pen Script', cursive; font-style: normal; font-weight: 400; font-size: clamp(32px, 3.4vw, 42px); letter-spacing: 0; color: var(--mustard-dk); }
@@ -167,22 +178,27 @@
 
     <!-- Left: Images -->
     <div class="pd-images">
-      <div class="pd-main-image" style="overflow:hidden;">
-        <img id="pd-main-img" src="images/pure-poundcake-slices.jpg" alt="노랗고 촉촉한 속살이 보이게 썬 퓨어 파운드케이크"
-             style="width:100%;height:100%;object-fit:cover;border-radius:12px;display:block;">
-        <span style="position:absolute;left:16px;bottom:16px;background:rgba(11,73,58,0.88);color:#fff;font-size:14px;font-weight:600;padding:8px 14px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,0.2);">밀가루 0g · 설탕 0g</span>
+      <div class="pc-gallery">
+      <div class="pd-main-image">
+        <img id="pd-main-img" src="images/poundcake/gallery-1-slices.jpg" alt="노랗고 촉촉한 속살이 보이게 썬 퓨어 파운드케이크">
+        <span class="pc-badge">밀가루 0g · 설탕 0g</span>
         <button class="wishlist-btn pd-wishlist" aria-label="Wishlist">♡</button>
       </div>
 
       <div class="pd-thumbnails">
-        <div class="pd-thumb pd-thumb-active" onclick="switchImg(this,'images/pure-poundcake-slices.jpg')">
-          <img src="images/pure-poundcake-slices.jpg" alt="썬 단면"
-               style="width:100%;height:100%;object-fit:cover;border-radius:6px;">
+        <div class="pd-thumb pd-thumb-active" onclick="switchImg(this,'images/poundcake/gallery-1-slices.jpg')">
+          <img src="images/poundcake/gallery-1-slices.jpg" alt="썬 파운드케이크">
         </div>
-        <div class="pd-thumb" onclick="switchImg(this,'images/pure-poundcake-loaf.jpg')">
-          <img src="images/pure-poundcake-loaf.jpg" alt="윗면이 자연스럽게 갈라진 파운드케이크"
-               style="width:100%;height:100%;object-fit:cover;border-radius:6px;">
+        <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-2-crumb.jpg')">
+          <img src="images/poundcake/gallery-2-crumb.jpg" alt="촘촘하고 촉촉한 단면" loading="lazy">
         </div>
+        <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-3-cut.jpg')">
+          <img src="images/poundcake/gallery-3-cut.jpg" alt="자른 단면과 조각" loading="lazy">
+        </div>
+        <div class="pd-thumb" onclick="switchImg(this,'images/poundcake/gallery-4-crack.jpg')">
+          <img src="images/poundcake/gallery-4-crack.jpg" alt="윗면이 자연스럽게 갈라진 파운드케이크" loading="lazy">
+        </div>
+      </div>
       </div>
     </div>
     <script>
@@ -346,7 +362,7 @@
           </div>
           <ul class="pc-room-items">
             <li>
-              <img src="images/poundcake/president-portion-butter.jpg" alt="포션 버터" loading="lazy">
+              <img src="images/poundcake/anchor-butter.jpg" alt="앵커 버터" loading="lazy" style="object-position:50% 70%;">
               <strong>버터</strong>
               <b>100g</b>
               <span>눌렀을 때<br>쑥 들어가게</span>
